@@ -67,7 +67,7 @@ body:has(#movieAV[open]){overflow:hidden}
 <p>“What should the audience remember?” For a restaurant, it might be the story behind a signature dish. For a school, it might be the one step a family needs to take next.</p>
 <p>Ameen shapes the script around that answer, then brings the story to life with editing, narration and AI-assisted visuals.</p>
 <a href="#contact">Discuss your project with Ameen <i class="arr " aria-hidden="true"></i></a></div></section>
-<section id="contact"><div><div class="tag">Contact</div><h2>Request a Quote</h2><p>What should your audience do after watching? Tell us your idea and deadline. We’ll review your brief and send you a written quote covering the scope, price and delivery date.</p><p>Review the quote before you commit.</p><br><a href="mailto:AxisVisualsAI@gmail.com">AxisVisualsAI@gmail.com <i class="arr " aria-hidden="true"></i></a></div>
+<section id="contact"><div><div class="tag">Contact</div><h2>Request a Quote</h2><p>What should your audience do after watching? Tell us your idea and deadline. We’ll review your brief and send you a written quote covering the scope, price and delivery date.</p><p>Review the quote before you commit.</p><br><a href="mailto:hello@axisvisuals.media">hello@axisvisuals.media <i class="arr " aria-hidden="true"></i></a></div>
 <form id="brief" method="post" action="https://formspree.io/f/xnjwjjqg"><label>Your name<input name="name" autocomplete="name" required maxlength="80"></label><label>Email<input type="email" autocomplete="email" required name="email"></label><label>Package<select name="package" id="choice"><option>Help me choose</option><option>Social short</option><option>Commercial</option><option>Explainer</option></select></label><label>Project details<textarea rows="4" maxlength="650" name="message" required placeholder="Tell us about your audience, goals and deadline."></textarea></label><button class="pill">Request a Quote <span><i class="arr " aria-hidden="true"></i></span></button><p id="status" role="status">No booking or payment is required.</p><textarea hidden readonly id="copy" rows="6" aria-label="Copy your project brief"></textarea></form></section></main>
 <footer><b>© Axis Visuals Media LLC</b><a href="#top">Back to top <i class="arr up" aria-hidden="true"></i></a></footer>
 <script>
@@ -92,7 +92,7 @@ $('#brief').onsubmit=async e=>{
  form.reset();
  }catch{
  status.textContent='We couldn’t confirm delivery. Keep a copy of your brief below or ';
- const link=document.createElement('a');link.textContent='contact us by email.';link.href='mailto:AxisVisualsAI@gmail.com?subject=Video%20inquiry&body='+encodeURIComponent(body);status.append(link);copy.value=body;copy.hidden=false;
+ const link=document.createElement('a');link.textContent='contact us by email.';link.href='mailto:hello@axisvisuals.media?subject=Video%20inquiry&body='+encodeURIComponent(body);status.append(link);copy.value=body;copy.hidden=false;
  }finally{clearTimeout(timer);button.disabled=false}
 };
 </script><script>
